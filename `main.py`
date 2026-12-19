@@ -1,0 +1,39 @@
+# Safe Radiation Dose Calculator
+# By Mahmoud Sayed Hussein
+# My projects for Turkiye Burslari application - Molecular Biology, Genetics and Bioinformatics
+
+print("Safe Radiation Dose Calculator")
+print("By Mahmoud Sayed Hussein")
+print("--------------------------------")
+
+# الأرقام الحقيقية
+weight = 70  # الوزن بالكيلو
+sessions = 28  # عدد الجلسات
+dose_per_session = 2.0  # الجرعة في الجلسة الواحدة Gy
+
+# الحساب
+total_dose = sessions * dose_per_session
+
+print(f"Weight: {weight} kg")
+print(f"Number of sessions: {sessions}")
+print(f"Dose per session: {dose_per_session} Gy")
+print(f"Total Dose: {total_dose} Gy")
+print("--------------------------------")
+
+# هل الجرعة آمنة ولا لأ؟
+if dose_per_session > 2.5:
+    print("Result: NOT SAFE ❌")
+    print("Dose per session is too high!")
+elif total_dose > 60:
+    print("Result: NOT SAFE ❌")
+    print("Total dose is too high! More than 60 Gy")
+elif total_dose >= 50 and total_dose <= 60:
+    print("Result: SAFE ✅")
+    print("Total dose is within safe range (50 - 60 Gy)")
+else:
+    print("Result: LOW DOSE ⚠️")
+    print("Dose is lower than usual, may not be effective")
+
+print("--------------------------------")
+print("Note: For educational purposes only.")
+print("Always consult a doctor.")
